@@ -1,0 +1,131 @@
+
+    * { margin: 0; padding: 0; box-sizing: border-box; }
+
+    body {
+      min-height: 100vh;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      font-family: Arial, sans-serif;
+      background-color: grey;
+    }
+
+    /* ── Wrapper centraliza cabeçalho + card ── */
+    .wrapper {
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      gap: 20px;
+      width: 340px;
+    }
+
+    /* ── Cabeçalho acima do card ── */
+    .header {
+      text-align: center;
+    }
+
+    .header .brand {
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      gap: 10px;
+      margin-bottom: 6px;
+    }
+
+    .header .brand-name {
+      font-size: 20px;
+      font-weight: bold;
+      color: #fff;
+      letter-spacing: -0.3px;
+    }
+
+    .header .brand-desc {
+      font-size: 13px;
+      color: #ddd;
+    }
+
+    /* ── Card ── */
+    .card {
+      background: #2a2a3d;
+      border-radius: 12px;
+      padding: 40px 36px;
+      width: 100%;
+      box-shadow: 0 4px 20px rgba(0,0,0,0.4);
+    }
+
+    h1 {
+      color: #fff;
+      font-size: 18px;
+      margin-bottom: 4px;
+      text-align: center;
+    }
+
+    .card-subtitle {
+      color: #aaa;
+      font-size: 12px;
+      text-align: center;
+      margin-bottom: 24px;
+    }
+
+    label {
+      display: block;
+      color: #aaa;
+      font-size: 13px;
+      margin-bottom: 6px;
+    }
+
+    input {
+      width: 100%;
+      padding: 10px 14px;
+      border-radius: 8px;
+      border: 1.5px solid #444;
+      background: #1e1e2e;
+      color: #fff;
+      font-size: 14px;
+      outline: none;
+      margin-bottom: 6px;
+      transition: border-color 0.2s;
+    }
+
+    input:focus { border-color: #7eb3ff; }
+    input.erro  { border-color: #ff6b6b; }
+
+    .msg-erro {
+      color: #ff6b6b;
+      font-size: 12px;
+      margin-bottom: 12px;
+      display: none;
+    }
+    .msg-erro.show { display: block; }
+
+    button {
+      width: 100%;
+      padding: 11px;
+      margin-top: 8px;
+      background: #4f8ef7;
+      color: #fff;
+      font-size: 15px;
+      font-weight: bold;
+      border: none;
+      border-radius: 8px;
+      cursor: pointer;
+      transition: background 0.2s;
+    }
+
+    button:hover { background: #3a7de0; }
+
+    /* ── Tela de sucesso ── */
+    #sucesso {
+      display: none;
+      text-align: center;
+    }
+
+    #sucesso p {
+      color: #aaa;
+      font-size: 14px;
+      margin-top: 8px;
+    }
+
+    #sucesso h2 { color: #fff; font-size: 20px; margin-top: 12px; }
+
+    .icone-ok { font-size: 48px; }

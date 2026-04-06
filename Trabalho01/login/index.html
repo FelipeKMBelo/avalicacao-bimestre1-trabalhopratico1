@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Login — Meu site moderno</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+  <main>
+    <div class="wrapper">
+
+      <!-- Cabeçalho acima do card -->
+      <div class="header">
+        <div class="brand">
+          <span class="brand-name">Site moderno</span>
+        </div>
+        <p class="brand-desc">Sistema responsivo e com animações</p>
+      </div>
+
+      <!-- Card de login -->
+      <div class="card">
+
+        <div id="formLogin">
+          <h1>Acesse sua conta</h1>
+          <p class="card-subtitle">Informe suas credenciais para continuar</p>
+
+          <label>E-mail</label>
+          <input type="email" id="email" placeholder="seu@email.com"/>
+          <div class="msg-erro" id="erroEmail">Informe um e-mail válido.</div>
+
+          <label>Senha</label>
+          <input type="password" id="senha" placeholder="••••••••"/>
+          <div class="msg-erro" id="erroSenha">E-mail ou senha incorretos.</div>
+
+          <button onclick="login()">Entrar</button>
+        </div>
+
+        <div id="sucesso">
+          <div class="icone-ok">✅</div>
+          <h2>Login realizado!</h2>
+          <p>Redirecionando...</p>
+        </div>
+
+      </div>
+    </div>
+  </main>
+<script src="back/script.js" defer></script>
+</body>
+</html>
